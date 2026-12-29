@@ -4,6 +4,8 @@ A 4-branch company network built in Cisco Packet Tracer for an Intro to Networks
 
 ## Topology
 
+![4-branch Packet Tracer topology](screenshots/topology.png)
+
 Four Cisco 2911 routers connect the branches over `/30` point-to-point links, using OSPF (area 0) for dynamic routing:
 
 ```text
@@ -50,3 +52,7 @@ All four DHCP servers hand out `192.168.1.3` as the DNS server so hosts in every
 4. From any PC or smartphone (for example, in Aswan):
    - Ping `192.168.1.4` (Web Server) or a host in Port Said.
    - Open the Web Browser and load `www.company.com`.
+
+### OSPF routing table (Aswan router)
+
+![Aswan router OSPF routing table](screenshots/ospf-routes.png)
